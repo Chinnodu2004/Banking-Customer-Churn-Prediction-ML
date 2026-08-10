@@ -46,7 +46,7 @@ Then open http://localhost:5000 in your browser and enter customer details to ge
 ### 3. Streamlit Dashboard
 Launch the interactive dashboard:
 ```bash
-python -m streamlit run streamlit_app.py
+python -m streamlit run streamlit_app.py  
 ```
 The dashboard displays model performance metrics and provides separate pages for prediction and evaluation.
 
